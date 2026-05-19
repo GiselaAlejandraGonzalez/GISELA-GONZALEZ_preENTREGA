@@ -1,0 +1,4 @@
+Python
+- Selenium
+- Pytest
+- WebDriver Manager
